@@ -33,6 +33,6 @@
     { "id": "orbita", "nome": "In orbita", "distanza": "Da 160 a 36.000 km", "parole": ["spacewalk", "space station", "stazione spaziale", "\\biss\\b", "satellit", "starlink", "orbit", "astronaut", "crew dragon", "debris", "detriti", "coolant"] },
     { "id": "luna", "nome": "Luna", "distanza": "384.400 km", "parole": ["moon", "lunar", "luna\\b", "artemis", "\\bclps\\b", "blue moon"] },
     { "id": "pianeti", "nome": "Sistema solare", "distanza": "Da milioni a miliardi di km", "parole": ["\\bmars\\b", "\\bmarte\\b", "marzian", "martian", "curiosity", "perseverance", "jupiter", "giove", "saturn", "venus", "venere", "mercur", "asteroid", "comet", "europa clipper", "juice", "\\bsole\\b", "solar wind", "solar flare"] },
-    { "id": "profondo", "nome": "Spazio profondo", "distanza": "Oltre 4 anni luce", "parole": ["hubble", "webb", "\\bstars?\\b", "stell", "galax", "galass", "exoplanet", "esopianet", "black hole", "buc[oh]i? ner", "telescop", "universe", "universo", "supernova", "nebul", "roman"] }
+    { "id": "profondo", "nome": "Spazio profondo", "distanza": "Oltre 4 anni luce", "parole": ["hubble", "webb", "james webb", "\\bstars?\\b", "stell", "galax", "galass", "exoplanet", "esopianet", "black hole", "buc[oh]i? ner", "telescop", "universe", "universo", "supernova", "nebul", "roman"] }
   ]
 }

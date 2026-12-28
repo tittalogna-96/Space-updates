@@ -56,6 +56,7 @@ def pulisci(testo, massimo=None):
     testo = html.unescape(re.sub(r"<[^>]+>", " ", testo))
     testo = re.sub(r"\s+", " ", testo).strip()
     testo = re.sub(r"\s*(The post|L'articolo|L’articolo) .{0,300}$", "", testo)
+    testo = re.sub(r"\s*\[(…|\.\.\.)\]$", "…", testo)
     if massimo and len(testo) > massimo:
         testo = testo[:massimo].rsplit(" ", 1)[0].rstrip(" ,.;:") + "…"
     return testo
@@ -139,7 +140,7 @@ def seleziona(articoli, config, adesso):
     validi = [a for a in articoli
               if a["url"].startswith(("https://", "http://")) and a["titolo"]
               and limite <= leggi_data(a["data"]) <= adesso + timedelta(hours=1)
-              and not any(re.search(p, a["titolo"], re.I) for p in config["escludi"])]
+              and not any(re.search(p, a["titolo"].replace("’", "'"), re.I) for p in config["escludi"])]
     # L'italiano passa davanti, così il titolo principale di un gruppo è in italiano se esiste.
     validi.sort(key=lambda a: (a["lingua"] != "it", -a["peso"], a["data"]))
 

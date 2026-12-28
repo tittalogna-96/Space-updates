@@ -47,6 +47,12 @@ class Prove(unittest.TestCase):
                           art("Cattiva", url="javascript:alert(1)")], CONFIG, ORA)
         self.assertEqual(n, [])
 
+    def test_casi_visti_dal_vivo(self):
+        self.assertEqual(ag.pulisci("Un successo italiano […]", 180), "Un successo italiano…")
+        n = ag.seleziona([art("What’s Happening in Space Policy December 27"),
+                          art("Cinque anni dal lancio del James Webb", lingua="it", sommario="Il lancio del 2021")], CONFIG, ORA)
+        self.assertEqual([x["sezione"] for x in n], ["profondo"])
+
     def test_html_protetto(self):
         n = ag.seleziona([art("Moon &lt;script&gt;x&lt;/script&gt; <b>ok</b>")], CONFIG, ORA)[0]
         self.assertNotIn("<script", ag.blocco(n, 3))
