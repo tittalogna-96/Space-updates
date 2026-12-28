@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T23:08:33+00:00",
+ "aggiornato": "2026-12-28T23:11:37+00:00",
  "errori": [],
  "notizie": [
   {
@@ -7,223 +7,124 @@
    "url": "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/",
    "fonte": "ASI",
    "data": "2026-12-28T12:45:50+00:00",
-   "sommario": "",
+   "sommario": "Un successo della filiera spaziale italiana […]",
    "lingua": "it",
    "altre": {
     "AstroSpace": "https://www.astrospace.it/2026/12/28/vega-c-ha-portato-in-orbita-i-primi-sei-satelliti-radar-nimbus-sar-della-costellazione-italiana-iride/",
     "NASASpaceflight": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/"
    },
    "sezione": "lancio",
-   "punti": 16.88
+   "punti": 16.8
   },
   {
    "titolo": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
    "fonte": "Spaceflight Now",
    "data": "2026-12-27T21:16:14+00:00",
-   "sommario": "",
+   "sommario": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to…",
    "lingua": "en",
    "altre": {},
    "sezione": "orbita",
-   "punti": 7.04
+   "punti": 6.69
   },
   {
    "titolo": "SLS Short Stack primed for 39B testing ahead of Artemis III",
    "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
    "fonte": "NASASpaceflight",
    "data": "2026-12-28T04:44:00+00:00",
-   "sommario": "",
+   "sommario": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…",
    "lingua": "en",
    "altre": {},
-   "sezione": "luna",
-   "punti": 6.67
+   "sezione": "lancio",
+   "punti": 6.42
   },
   {
    "titolo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
    "fonte": "NASA",
    "data": "2026-12-28T20:58:44+00:00",
-   "sommario": "",
+   "sommario": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space…",
    "lingua": "en",
    "altre": {},
    "sezione": "luna",
-   "punti": 5.96
-  },
-  {
-   "titolo": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
-   "fonte": "Spaceflight Now",
-   "data": "2026-12-27T20:55:45+00:00",
-   "sommario": "",
-   "lingua": "en",
-   "altre": {},
-   "sezione": "orbita",
-   "punti": 5.53
+   "punti": 5.93
   },
   {
    "titolo": "Avio Completes Third and Final Vega C Mission of 2026",
    "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
    "fonte": "European Spaceflight",
    "data": "2026-12-28T15:02:43+00:00",
-   "sommario": "",
+   "sommario": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07…",
    "lingua": "en",
    "altre": {},
    "sezione": "lancio",
-   "punti": 5.36
+   "punti": 5.25
   },
   {
-   "titolo": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
-   "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
-   "fonte": "European Spaceflight",
-   "data": "2026-12-27T06:00:46+00:00",
-   "sommario": "",
+   "titolo": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+   "fonte": "Spaceflight Now",
+   "data": "2026-12-27T20:55:45+00:00",
+   "sommario": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed…",
    "lingua": "en",
    "altre": {},
-   "sezione": "lancio",
-   "punti": 4.77
-  },
-  {
-   "titolo": "Webb Telescope Brings Hidden Stars to Light",
-   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-   "fonte": "NASA",
-   "data": "2026-12-28T15:13:01+00:00",
-   "sommario": "",
-   "lingua": "en",
-   "altre": {},
-   "sezione": "profondo",
-   "punti": 4.36
+   "sezione": "orbita",
+   "punti": 5.18
   },
   {
    "titolo": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
    "fonte": "NASA",
    "data": "2026-12-28T15:25:51+00:00",
-   "sommario": "",
+   "sommario": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
    "lingua": "en",
    "altre": {},
    "sezione": "orbita",
-   "punti": 4.36
+   "punti": 4.26
   },
   {
-   "titolo": "Q&A: The Man Behind Spain's Proposed €220 Million Alcaraz Space Lab",
-   "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
-   "fonte": "European Spaceflight",
-   "data": "2026-12-28T06:30:54+00:00",
-   "sommario": "",
-   "lingua": "en",
-   "altre": {},
-   "sezione": "terra",
-   "punti": 3.7
-  },
-  {
-   "titolo": "SpaceX's Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
-   "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
-   "fonte": "Spaceflight Now",
-   "data": "2026-12-26T16:07:23+00:00",
-   "sommario": "",
-   "lingua": "en",
-   "altre": {},
-   "sezione": "lancio",
-   "punti": 3.52
-  },
-  {
-   "titolo": "Fissato per il 6 gennaio il test di rifornimento dell'SLS di Artemis III. Il 28 dicembre il trasferimento in rampa",
-   "url": "https://www.astrospace.it/2026/12/23/fissato-per-il-6-gennaio-il-test-di-rifornimento-dellsls-di-artemis-iii-il-28-dicembre-il-trasferimento-in-rampa/",
-   "fonte": "AstroSpace",
-   "data": "2026-12-23T07:47:18+00:00",
-   "sommario": "",
-   "lingua": "it",
-   "altre": {},
-   "sezione": "lancio",
-   "punti": 3.08
-  },
-  {
-   "titolo": "Doppia cattura per SpaceX! Il volo 16 di Starship scrive un'altra pagina di storia spaziale",
-   "url": "https://www.astrospace.it/2026/12/22/doppia-cattura-per-spacex-il-volo-16-di-starship-scrive-unaltra-pagina-di-storia-spaziale/",
-   "fonte": "AstroSpace",
-   "data": "2026-12-22T20:03:18+00:00",
-   "sommario": "",
-   "lingua": "it",
-   "altre": {},
-   "sezione": "lancio",
-   "punti": 2.87
-  },
-  {
-   "titolo": "NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere",
-   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "titolo": "Webb Telescope Brings Hidden Stars to Light",
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
    "fonte": "NASA",
-   "data": "2026-12-24T10:00:00+00:00",
-   "sommario": "",
+   "data": "2026-12-28T15:13:01+00:00",
+   "sommario": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation…",
    "lingua": "en",
    "altre": {},
    "sezione": "profondo",
-   "punti": 2.55
+   "punti": 4.25
+  },
+  {
+   "titolo": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
+   "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
+   "fonte": "European Spaceflight",
+   "data": "2026-12-28T06:30:54+00:00",
+   "sommario": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December…",
+   "lingua": "en",
+   "altre": {},
+   "sezione": "terra",
+   "punti": 3.48
+  },
+  {
+   "titolo": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/",
+   "fonte": "SpacePolicyOnline.com",
+   "data": "2026-12-27T16:17:55+00:00",
+   "sommario": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
+   "lingua": "en",
+   "altre": {},
+   "sezione": "terra",
+   "punti": 3.03
   },
   {
    "titolo": "Cinque anni dal lancio del James Webb. Cosa ci ha raccontato finora, e cosa può ancora raccontarci?",
    "url": "https://www.astrospace.it/2026/12/25/cinque-anni-dal-lancio-del-james-webb-cosa-ci-ha-raccontato-finora-e-cosa-puo-ancora-raccontarci/",
    "fonte": "AstroSpace",
    "data": "2026-12-25T09:00:07+00:00",
-   "sommario": "",
+   "sommario": "Il 25 dicembre 2021, poco dopo le 13:20 italiane, proprio durante il pranzo del giorno di Natale, un razzo Ariane 5 partiva dallo spazioporto europeo di Kourou, in Guyana…",
    "lingua": "it",
-   "altre": {},
-   "sezione": "profondo",
-   "punti": 2.46
-  },
-  {
-   "titolo": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-   "fonte": "NASA",
-   "data": "2026-12-23T22:42:08+00:00",
-   "sommario": "",
-   "lingua": "en",
-   "altre": {},
-   "sezione": "pianeti",
-   "punti": 2.35
-  },
-  {
-   "titolo": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-   "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
-   "fonte": "NASASpaceflight",
-   "data": "2026-12-24T20:30:53+00:00",
-   "sommario": "",
-   "lingua": "en",
-   "altre": {},
-   "sezione": "luna",
-   "punti": 2.24
-  },
-  {
-   "titolo": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
-   "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
-   "fonte": "European Spaceflight",
-   "data": "2026-12-24T06:00:24+00:00",
-   "sommario": "",
-   "lingua": "en",
-   "altre": {},
-   "sezione": "terra",
-   "punti": 1.98
-  },
-  {
-   "titolo": "Il coronografo del telescopio Roman è riuscito a ridurre di 10 milioni di volte la luce di una stella, per cercare pianeti",
-   "url": "https://www.astrospace.it/2026/12/23/il-coronografo-del-telescopio-roman-e-riuscito-a-ridurre-di-10-milioni-di-volte-la-luce-di-una-stella-per-cercare-pianeti/",
-   "fonte": "AstroSpace",
-   "data": "2026-12-23T09:37:56+00:00",
-   "sommario": "",
-   "lingua": "it",
-   "altre": {},
-   "sezione": "profondo",
-   "punti": 1.62
-  },
-  {
-   "titolo": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
-   "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
-   "fonte": "European Spaceflight",
-   "data": "2026-12-23T06:00:13+00:00",
-   "sommario": "",
-   "lingua": "en",
    "altre": {},
    "sezione": "lancio",
-   "punti": 1.55
+   "punti": 1.31
   }
  ]
 }
