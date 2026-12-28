@@ -1,0 +1,38 @@
+{
+  "ore_tra_aggiornamenti": 44,
+  "giorni_di_notizie": 4,
+  "notizie_per_sezione": 6,
+  "api": {
+    "url": "https://api.spaceflightnewsapi.net/v4/articles/?limit=100",
+    "testate": {
+      "NASA": 1.5,
+      "ESA": 1.5,
+      "Jet Propulsion Laboratory": 1.5,
+      "CNES": 1.5,
+      "Reuters": 1.5,
+      "SpaceNews": 1.5,
+      "Spaceflight Now": 1.5,
+      "NASASpaceflight": 1,
+      "European Spaceflight": 1,
+      "Arstechnica": 1,
+      "SpacePolicyOnline.com": 1,
+      "Planetary Society": 1,
+      "The Space Review": 0.5,
+      "Space.com": 0.5
+    }
+  },
+  "feed": [
+    { "nome": "ASI", "url": "https://www.asi.it/feed/", "lingua": "it", "peso": 1.5 },
+    { "nome": "AstroSpace", "url": "https://www.astrospace.it/feed/", "lingua": "it", "peso": 1 }
+  ],
+  "escludi": ["\\bAPOD\\b", "^live coverage", "photo of the day", "^counting down to", "calendario", "podcast", "^what's happening in space policy", "\\bdeals?\\b", "episodes, ranked"],
+  "parole_importanti": ["artemis", "starship", "emergency", "emergenza", "failure", "fallit", "anomaly", "anomalia", "first", "prim[oaie]", "astronaut", "crew", "equipaggio", "spacewalk", "discover", "scopert", "landing", "atterragg", "budget", "vega", "ariane", "iride"],
+  "sezioni": [
+    { "id": "terra", "nome": "A terra", "distanza": "Industria, politica, programmi", "parole": ["budget", "contract", "contratt", "ceo", "minister", "facility", "policy", "politic", "agreement", "accord", "programme", "government", "funding", "industr", "fabbric"] },
+    { "id": "lancio", "nome": "In rampa", "distanza": "Da 0 a 100 km", "parole": ["launch", "lanci", "rocket", "razz", "falcon", "starship", "vega", "ariane", "sls", "miura", "electron", "new glenn", "booster", "engine", "motore", "rampa", "liftoff"] },
+    { "id": "orbita", "nome": "In orbita", "distanza": "Da 160 a 36.000 km", "parole": ["spacewalk", "space station", "stazione spaziale", "\\biss\\b", "satellit", "starlink", "orbit", "astronaut", "crew dragon", "debris", "detriti", "coolant"] },
+    { "id": "luna", "nome": "Luna", "distanza": "384.400 km", "parole": ["moon", "lunar", "luna\\b", "artemis", "\\bclps\\b", "blue moon"] },
+    { "id": "pianeti", "nome": "Sistema solare", "distanza": "Da milioni a miliardi di km", "parole": ["\\bmars\\b", "\\bmarte\\b", "marzian", "martian", "curiosity", "perseverance", "jupiter", "giove", "saturn", "venus", "venere", "mercur", "asteroid", "comet", "europa clipper", "juice", "\\bsole\\b", "solar wind", "solar flare"] },
+    { "id": "profondo", "nome": "Spazio profondo", "distanza": "Oltre 4 anni luce", "parole": ["hubble", "webb", "\\bstars?\\b", "stell", "galax", "galass", "exoplanet", "esopianet", "black hole", "buc[oh]i? ner", "telescop", "universe", "universo", "supernova", "nebul", "roman"] }
+  ]
+}

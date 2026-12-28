@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space Updates</title>
+<meta name="description" content="Le notizie più rilevanti del settore spaziale, aggiornate ogni due giorni.">
+<meta name="theme-color" content="#f3f8fb">
+<style>
+@font-face{font-family:Archivo;src:url(data:font/woff2;base64,{{FONT}}) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.5 Archivo,system-ui,sans-serif;color:#0c2340;background:#f3f8fb;overflow-wrap:break-word}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h2,h3{text-wrap:balance}
+h2 a,h3 a{text-decoration:none}
+h2 a:hover,h3 a:hover{text-decoration:underline}
+.dentro{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+.testata{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 2rem;padding-top:1.25rem}
+h1{font-size:1.25rem;font-weight:800;font-stretch:110%}
+.testata p,.fonte,.altre{font-size:.9375rem}
+nav ul{display:flex;flex-wrap:wrap;gap:0 1.25rem;padding:.5rem 0 0;list-style:none}
+nav a{display:inline-block;padding:.55rem 0;font-weight:600}
+.apertura{padding-top:2.5rem;padding-bottom:3.5rem}
+.apertura .sommario{max-width:42rem;margin-top:1rem;font-size:1.1875rem}
+.apertura .fonte{margin-top:.75rem}
+.primo h2{font-size:clamp(2.1rem,6.4vw,4.4rem);line-height:1.04;font-weight:750;font-stretch:88%;letter-spacing:-.015em}
+.secondi{display:grid;gap:2rem;margin-top:3rem}
+.secondi h2{font-size:1.5rem;line-height:1.18;font-weight:700;font-stretch:94%}
+.secondi .sommario{font-size:1.0625rem;margin-top:.5rem}
+.banda{padding:3rem 0 3.5rem;background:var(--b);color:var(--t)}
+.banda header{margin-bottom:1.75rem}
+.banda h2{font-size:clamp(1.9rem,5vw,3rem);line-height:1.05;font-weight:800;font-stretch:var(--w)}
+.lista{display:grid;gap:1.75rem}
+.banda h3{font-size:1.1875rem;line-height:1.28;font-weight:650}
+.banda .sommario{margin-top:.35rem}
+.banda .fonte{margin-top:.35rem}
+/* Dal suolo allo spazio profondo: il cielo si scurisce e i titoli si allargano. */
+#terra{--b:#dcebf4;--t:#0c2340;--w:70%}
+#lancio{--b:#a8cfe6;--t:#0c2340;--w:80%}
+#orbita{--b:#1f6098;--t:#fff;--w:92%}
+#luna{--b:#17457a;--t:#fff;--w:102%}
+#pianeti{--b:#122c5b;--t:#f0f4fb;--w:114%}
+#profondo{--b:#0a1536;--t:#eaf0fb;--w:125%}
+footer{padding:2.5rem 0 3rem;font-size:.9375rem}
+footer p{max-width:46rem}
+footer p+p{margin-top:.75rem}
+@media(min-width:48rem){
+ .secondi{grid-template-columns:1fr 1fr;gap:3rem}
+ .banda .dentro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:3rem}
+ .banda header{position:sticky;top:2rem;align-self:start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="dentro">
+<header class="testata"><h1>Space Updates</h1><p>Aggiornato il {{AGGIORNATO}}</p></header>
+<nav aria-label="Sezioni"><ul>{{MENU}}</ul></nav>
+</div>
+<main>
+<div class="dentro apertura"><div class="primo">{{PRIMO}}</div><div class="secondi">{{SECONDI}}</div></div>
+{{BANDE}}
+</main>
+<footer><div class="dentro">
+<p>Si aggiorna ogni due giorni. Contano di più le notizie riprese da più testate, quelle recenti e quelle su missioni ed eventi importanti.</p>
+<p>Fonti: {{FONTI}}. Gli articoli in inglese arrivano tramite Spaceflight News API. Titoli ed estratti appartengono alle rispettive testate.</p>
+{{AVVISO}}
+</div></footer>
+</body>
+</html>
