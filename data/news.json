@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T23:11:37+00:00",
+ "aggiornato": "2026-12-28T23:12:56+00:00",
  "errori": [],
  "notizie": [
   {
@@ -7,14 +7,14 @@
    "url": "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/",
    "fonte": "ASI",
    "data": "2026-12-28T12:45:50+00:00",
-   "sommario": "Un successo della filiera spaziale italiana […]",
+   "sommario": "Un successo della filiera spaziale italiana…",
    "lingua": "it",
    "altre": {
     "AstroSpace": "https://www.astrospace.it/2026/12/28/vega-c-ha-portato-in-orbita-i-primi-sei-satelliti-radar-nimbus-sar-della-costellazione-italiana-iride/",
     "NASASpaceflight": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/"
    },
    "sezione": "lancio",
-   "punti": 16.8
+   "punti": 16.79
   },
   {
    "titolo": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -58,7 +58,7 @@
    "lingua": "en",
    "altre": {},
    "sezione": "lancio",
-   "punti": 5.25
+   "punti": 5.24
   },
   {
    "titolo": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
@@ -105,17 +105,6 @@
    "punti": 3.48
   },
   {
-   "titolo": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
-   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/",
-   "fonte": "SpacePolicyOnline.com",
-   "data": "2026-12-27T16:17:55+00:00",
-   "sommario": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
-   "lingua": "en",
-   "altre": {},
-   "sezione": "terra",
-   "punti": 3.03
-  },
-  {
    "titolo": "Cinque anni dal lancio del James Webb. Cosa ci ha raccontato finora, e cosa può ancora raccontarci?",
    "url": "https://www.astrospace.it/2026/12/25/cinque-anni-dal-lancio-del-james-webb-cosa-ci-ha-raccontato-finora-e-cosa-puo-ancora-raccontarci/",
    "fonte": "AstroSpace",
@@ -123,7 +112,7 @@
    "sommario": "Il 25 dicembre 2021, poco dopo le 13:20 italiane, proprio durante il pranzo del giorno di Natale, un razzo Ariane 5 partiva dallo spazioporto europeo di Kourou, in Guyana…",
    "lingua": "it",
    "altre": {},
-   "sezione": "lancio",
+   "sezione": "profondo",
    "punti": 1.31
   }
  ]
