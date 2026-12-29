@@ -107,7 +107,7 @@
     {
       "id": "europa",
       "nome": "Europa",
-      "parole": ["\\besa\\b", "europa\\b(?! clipper)", "europe", "\\beu\\b", "\\bue\\b", "ariane 6", "iris2", "iris²", "german", "spain", "spanish", "spagn", "\\buk\\b", "british", "britann", "isar aerospace", "\\bpld\\b", "\\borbex", "\\brfa\\b"]
+      "parole": ["\\besa\\b", "europa\\b(?! clipper)", "europe", "\\beu\\b", "\\bue\\b", "ariane 6", "iris2", "iris²", "german", "spain", "spanish", "spagn", "\\buk\\b", "british", "britann", "scot(land|tish)", "scozz", "scozia", "norw", "norveg", "swed", "svezia", "svedes", "poland", "polish", "polonia", "portug", "danish", "denmark", "isar aerospace", "\\bpld\\b", "\\borbex", "\\brfa\\b"]
     },
     {
       "id": "usa",

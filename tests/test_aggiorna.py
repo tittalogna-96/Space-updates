@@ -58,7 +58,7 @@ class Prove(unittest.TestCase):
                 "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO": ["francia"],
                 "Europa Clipper tells us more": [], "ESA to Launch European Crew Capsule Call": ["europa"],
                 "China details its path to a crewed Moon landing": ["cina"],
-                "Un vaccino in Indiana": [], "La missione cinese Tianwen-4 orbiterà Callisto": ["cina"]}
+                "Un vaccino in Indiana": [], "Scotland Reaches Milestone in Spaceport": ["europa"], "La missione cinese Tianwen-4 orbiterà Callisto": ["cina"]}
         for titolo, attesi in casi.items():
             self.assertEqual(ag.paesi_di([art(titolo, "Arstechnica")], CONFIG), attesi, titolo)
         self.assertEqual(ag.paesi_di([art("New Geely Satellite Group", "China in Space")], CONFIG), ["cina"])
