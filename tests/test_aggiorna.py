@@ -43,7 +43,7 @@ class Prove(unittest.TestCase):
         self.assertEqual(len(n), 2)
 
     def test_scarta_vecchi_esclusi_e_link_non_sicuri(self):
-        n = ag.seleziona([art("Vecchia", data="2026-12-01T10:00:00Z"), art("APOD: Moon"),
+        n = ag.seleziona([art("Vecchia", data="2026-11-01T10:00:00Z"), art("APOD: Moon"),
                           art("Cattiva", url="javascript:alert(1)")], CONFIG, ORA)
         self.assertEqual(n, [])
 
@@ -52,6 +52,23 @@ class Prove(unittest.TestCase):
         n = ag.seleziona([art("What’s Happening in Space Policy December 27"),
                           art("Cinque anni dal lancio del James Webb", lingua="it", sommario="Il lancio del 2021")], CONFIG, ORA)
         self.assertEqual([x["sezione"] for x in n], ["profondo"])
+
+    def test_paesi(self):
+        casi = {"NASA, Italian Space Agency Partner to Build Moon Base Habitat": ["italia", "usa"],
+                "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO": ["francia"],
+                "Europa Clipper tells us more": [], "ESA to Launch European Crew Capsule Call": ["europa"],
+                "China details its path to a crewed Moon landing": ["cina"],
+                "Un vaccino in Indiana": [], "La missione cinese Tianwen-4 orbiterà Callisto": ["cina"]}
+        for titolo, attesi in casi.items():
+            self.assertEqual(ag.paesi_di([art(titolo, "Arstechnica")], CONFIG), attesi, titolo)
+        self.assertEqual(ag.paesi_di([art("New Geely Satellite Group", "China in Space")], CONFIG), ["cina"])
+        self.assertEqual(ag.paesi_di([art("Stars", "NASA")], CONFIG), ["usa"])
+
+    def test_completa_fino_al_minimo(self):
+        voci = [art(f"China {p} {p}x{p}", data=f"2026-12-{g}T10:00:00Z")
+                for p, g in (("alfa", "28"), ("beta", "10"), ("gamma", "05"), ("delta", "15"), ("zeta", "01"))]
+        cina = ag.componi(ag.seleziona(voci, CONFIG, ORA), CONFIG)["paesi"]["cina"]
+        self.assertEqual([n["titolo"].split()[1] for n in cina], ["alfa", "delta", "beta"])
 
     def test_html_protetto(self):
         n = ag.seleziona([art("Moon &lt;script&gt;x&lt;/script&gt; <b>ok</b>")], CONFIG, ORA)[0]

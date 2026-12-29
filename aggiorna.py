@@ -16,10 +16,12 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from functools import lru_cache
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -97,7 +99,11 @@ def leggi_rss(contenuto, feed):
 
 def raccogli(config):
     articoli, errori = [], []
-    lavori = [("Spaceflight News API", config["api"]["url"], lambda c: leggi_api(c, config["api"]["testate"]))]
+    api = config["api"]
+    richieste = [{"limit": 100, "offset": 100 * n} for n in range(api["pagine"])]
+    richieste += [{"limit": 40, "title_contains_one": parole} for parole in api["ricerche"]]
+    lavori = [("Spaceflight News API", api["indirizzo"] + "?" + urllib.parse.urlencode(r),
+               lambda c: leggi_api(c, api["testate"])) for r in richieste]
     lavori += [(f["nome"], f["url"], lambda c, f=f: leggi_rss(c, f)) for f in config["feed"]]
     for nome, url, leggi in lavori:
         try:
@@ -106,7 +112,8 @@ def raccogli(config):
             articoli += trovati
         except Exception as errore:  # una fonte guasta non deve fermare le altre
             print(f"ATTENZIONE {nome}: {errore}", file=sys.stderr)
-            errori.append(nome)
+            if nome not in errori:
+                errori.append(nome)
     return articoli, errori
 
 
@@ -116,6 +123,7 @@ def conta(parole, testo):
     return sum(bool(re.search(p if p.startswith("\\b") else r"\b" + p, testo, re.I)) for p in parole)
 
 
+@lru_cache(maxsize=None)
 def termini(titolo):
     piatto = unicodedata.normalize("NFKD", titolo).encode("ascii", "ignore").decode().lower()
     piatto = re.sub(r"\bvega[- ]c\b", "vegac", piatto)
@@ -135,9 +143,24 @@ def stesso_fatto(a, b):
     return comuni >= 3 and comuni / min(len(ta), len(tb)) >= 0.4
 
 
+def paesi_di(gruppo, config):
+    """I paesi citati nei titoli; se non ce ne sono, quelli della fonte o dell'estratto."""
+    titoli = " | ".join(a["titolo"] for a in gruppo)
+    trovati = [p["id"] for p in config["paesi"] if conta(p["parole"], titoli)]
+    fonti = {a["fonte"] for a in gruppo}
+    fissi = {f["nome"]: f["paese"] for f in config["feed"] if f.get("paese")}
+    trovati += [fissi[f] for f in fonti if f in fissi]
+    if not trovati:
+        trovati = [p["id"] for p in config["paesi"] if fonti & set(p.get("fonti", []))]
+    if not trovati:
+        trovati = [p["id"] for p in config["paesi"] if conta(p["parole"], gruppo[0]["sommario"])]
+    return sorted(set(trovati))
+
+
 def seleziona(articoli, config, adesso):
-    limite = adesso - timedelta(days=config["giorni_di_notizie"])
-    validi = [a for a in articoli
+    """Filtra, unisce gli articoli sullo stesso fatto e assegna punti, sezione e paesi."""
+    limite = adesso - timedelta(days=config["giorni_di_riserva"])
+    validi = [a for a in {a["url"]: a for a in articoli}.values()
               if a["url"].startswith(("https://", "http://")) and a["titolo"]
               and limite <= leggi_data(a["data"]) <= adesso + timedelta(hours=1)
               and not any(re.search(p, a["titolo"].replace("’", "'"), re.I) for p in config["escludi"])]
@@ -165,9 +188,28 @@ def seleziona(articoli, config, adesso):
         # A parità vince la sezione più lontana dalla Terra; senza indizi si resta "A terra".
         sezione = max(reversed(voti), key=voti.get) if any(voti.values()) else config["sezioni"][0]["id"]
         notizie.append({**{k: capo[k] for k in ("titolo", "url", "fonte", "data", "sommario", "lingua")},
-                        "altre": altre, "sezione": sezione, "punti": round(punti, 2)})
+                        "altre": altre, "sezione": sezione, "paesi": paesi_di(gruppo, config),
+                        "recente": eta <= config["giorni_di_notizie"], "punti": round(punti, 2)})
     notizie.sort(key=lambda n: -n["punti"])
     return notizie
+
+
+def riempi(candidate, minimo, massimo):
+    """Le recenti per rilevanza; se sono meno del minimo, completa con le ultime uscite prima."""
+    scelte = [n for n in candidate if n["recente"]][:massimo]
+    vecchie = sorted((n for n in candidate if not n["recente"]), key=lambda n: n["data"], reverse=True)
+    return scelte + vecchie[:max(0, minimo - len(scelte))]
+
+
+def componi(notizie, config):
+    minimo = config["notizie_minime"]
+    primo = riempi(notizie, 3, 3)
+    resto = [n for n in notizie if n not in primo]
+    return {"primo_piano": primo,
+            "paesi": {p["id"]: riempi([n for n in notizie if p["id"] in n["paesi"]], minimo, config["notizie_per_paese"])
+                      for p in config["paesi"]},
+            "sezioni": {s["id"]: riempi([n for n in resto if n["sezione"] == s["id"]], minimo, config["notizie_per_sezione"])
+                        for s in config["sezioni"]}}
 
 
 # ---------- pagina ----------
@@ -192,11 +234,16 @@ def blocco(n, livello, sommario=True):
 
 
 def genera(dati, config):
-    notizie = dati["notizie"]
-    primo_piano, resto = notizie[:3], notizie[3:]
-    bande, menu = [], []
+    primo_piano = dati["primo_piano"]
+    bande, menu, menu_paesi, paesi = [], [], [], []
+    for p in config["paesi"]:
+        voci = dati["paesi"].get(p["id"])
+        if voci:
+            menu_paesi.append(f'<li><a href="#{p["id"]}">{html.escape(p["nome"])}</a></li>')
+            paesi.append(f'<section id="{p["id"]}" class="paese"><h3>{html.escape(p["nome"])}</h3>'
+                         + "".join(blocco(n, 4, sommario=False) for n in voci) + "</section>")
     for s in config["sezioni"]:
-        voci = [n for n in resto if n["sezione"] == s["id"]][:config["notizie_per_sezione"]]
+        voci = dati["sezioni"].get(s["id"])
         if voci:
             menu.append(f'<li><a href="#{s["id"]}">{html.escape(s["nome"])}</a></li>')
             bande.append(f'<section id="{s["id"]}" class="banda"><div class="dentro"><header><h2>{html.escape(s["nome"])}</h2>'
@@ -213,7 +260,7 @@ def genera(dati, config):
         "MENU": "".join(menu),
         "PRIMO": blocco(primo_piano[0], 2) if primo_piano else "<p>Nessuna notizia negli ultimi giorni.</p>",
         "SECONDI": "".join(blocco(n, 2) for n in primo_piano[1:]),
-        "BANDE": "".join(bande), "FONTI": html.escape(", ".join(fonti)), "AVVISO": avviso,
+        "MENU_PAESI": "".join(menu_paesi), "PAESI": "".join(paesi), "BANDE": "".join(bande), "FONTI": html.escape(", ".join(fonti)), "AVVISO": avviso,
     }
     modello = (QUI / "template.html").read_text(encoding="utf-8")
     PAGINA.parent.mkdir(exist_ok=True)
@@ -246,12 +293,13 @@ def main():
         notizie = seleziona(articoli, config, adesso)
         if not notizie:
             sys.exit("Nessuna notizia raccolta: la pagina precedente resta com'è.")
-        dati = {"aggiornato": adesso.isoformat(timespec="seconds"), "errori": errori, "notizie": notizie}
+        dati = {"aggiornato": adesso.isoformat(timespec="seconds"), "errori": errori, **componi(notizie, config)}
         DATI.parent.mkdir(exist_ok=True)
         DATI.write_text(json.dumps(dati, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     genera(dati, config)
     segnala(True)
-    print(f"Pagina generata con {len(dati['notizie'])} notizie.")
+    for gruppo in ("paesi", "sezioni"):
+        print(gruppo, {k: len(v) for k, v in dati[gruppo].items()})
 
 
 if __name__ == "__main__":

@@ -3,7 +3,9 @@
   "giorni_di_notizie": 4,
   "notizie_per_sezione": 6,
   "api": {
-    "url": "https://api.spaceflightnewsapi.net/v4/articles/?limit=100",
+    "indirizzo": "https://api.spaceflightnewsapi.net/v4/articles/",
+    "pagine": 3,
+    "ricerche": ["italy,italian,avio,leonardo,thales alenia", "france,french,cnes,arianegroup,arianespace,maiaspace", "europe,european,germany,german,spain,spanish", "china,chinese,tiangong,shenzhou,long march", "india,isro,japan,jaxa,russia,roscosmos,korea,rocket lab"],
     "testate": {
       "NASA": 1.5,
       "ESA": 1.5,
@@ -22,17 +24,106 @@
     }
   },
   "feed": [
-    { "nome": "ASI", "url": "https://www.asi.it/feed/", "lingua": "it", "peso": 1.5 },
-    { "nome": "AstroSpace", "url": "https://www.astrospace.it/feed/", "lingua": "it", "peso": 1 }
+    {
+      "nome": "ASI",
+      "url": "https://www.asi.it/feed/",
+      "lingua": "it",
+      "peso": 1.5
+    },
+    {
+      "nome": "AstroSpace",
+      "url": "https://www.astrospace.it/feed/",
+      "lingua": "it",
+      "peso": 1
+    },
+    {
+      "nome": "AstroSpace",
+      "url": "https://www.astrospace.it/tag/cina/feed/",
+      "lingua": "it",
+      "peso": 1
+    },
+    {
+      "nome": "China in Space",
+      "url": "https://www.china-in-space.com/feed",
+      "lingua": "en",
+      "peso": 1,
+      "paese": "cina"
+    }
   ],
-  "escludi": ["\\bAPOD\\b", "^live coverage", "photo of the day", "^counting down to", "calendario", "podcast", "^what's happening in space policy", "\\bdeals?\\b", "episodes, ranked"],
+  "escludi": ["\\bAPOD\\b", "^live coverage", "photo of the day", "^counting down to", "calendario", "podcast", "^what's happening in space policy", "\\bdeals?\\b", "episodes, ranked", "^launch preview", "^protected:"],
   "parole_importanti": ["artemis", "starship", "emergency", "emergenza", "failure", "fallit", "anomaly", "anomalia", "first", "prim[oaie]", "astronaut", "crew", "equipaggio", "spacewalk", "discover", "scopert", "landing", "atterragg", "budget", "vega", "ariane", "iride"],
   "sezioni": [
-    { "id": "terra", "nome": "A terra", "distanza": "Industria, politica, programmi", "parole": ["budget", "contract", "contratt", "ceo", "minister", "facility", "policy", "politic", "agreement", "accord", "programme", "government", "funding", "industr", "fabbric"] },
-    { "id": "lancio", "nome": "In rampa", "distanza": "Da 0 a 100 km", "parole": ["launch", "lanci", "rocket", "razz", "falcon", "starship", "vega", "ariane", "sls", "miura", "electron", "new glenn", "booster", "engine", "motore", "rampa", "liftoff"] },
-    { "id": "orbita", "nome": "In orbita", "distanza": "Da 160 a 36.000 km", "parole": ["spacewalk", "space station", "stazione spaziale", "\\biss\\b", "satellit", "starlink", "orbit", "astronaut", "crew dragon", "debris", "detriti", "coolant"] },
-    { "id": "luna", "nome": "Luna", "distanza": "384.400 km", "parole": ["moon", "lunar", "luna\\b", "artemis", "\\bclps\\b", "blue moon"] },
-    { "id": "pianeti", "nome": "Sistema solare", "distanza": "Da milioni a miliardi di km", "parole": ["\\bmars\\b", "\\bmarte\\b", "marzian", "martian", "curiosity", "perseverance", "jupiter", "giove", "saturn", "venus", "venere", "mercur", "asteroid", "comet", "europa clipper", "juice", "\\bsole\\b", "solar wind", "solar flare"] },
-    { "id": "profondo", "nome": "Spazio profondo", "distanza": "Oltre 4 anni luce", "parole": ["hubble", "webb", "james webb", "\\bstars?\\b", "stell", "galax", "galass", "exoplanet", "esopianet", "black hole", "buc[oh]i? ner", "telescop", "universe", "universo", "supernova", "nebul", "roman"] }
+    {
+      "id": "terra",
+      "nome": "A terra",
+      "distanza": "Industria, politica, programmi",
+      "parole": ["budget", "contract", "contratt", "ceo", "minister", "facility", "policy", "politic", "agreement", "accord", "programme", "government", "funding", "industr", "fabbric"]
+    },
+    {
+      "id": "lancio",
+      "nome": "In rampa",
+      "distanza": "Da 0 a 100 km",
+      "parole": ["launch", "lanci", "rocket", "razz", "falcon", "starship", "vega", "ariane", "sls", "miura", "electron", "new glenn", "booster", "engine", "motore", "rampa", "liftoff"]
+    },
+    {
+      "id": "orbita",
+      "nome": "In orbita",
+      "distanza": "Da 160 a 36.000 km",
+      "parole": ["spacewalk", "space station", "stazione spaziale", "\\biss\\b", "satellit", "starlink", "orbit", "astronaut", "crew dragon", "debris", "detriti", "coolant"]
+    },
+    {
+      "id": "luna",
+      "nome": "Luna",
+      "distanza": "384.400 km",
+      "parole": ["moon", "lunar", "luna\\b", "artemis", "\\bclps\\b", "blue moon"]
+    },
+    {
+      "id": "pianeti",
+      "nome": "Sistema solare",
+      "distanza": "Da milioni a miliardi di km",
+      "parole": ["\\bmars\\b", "\\bmarte\\b", "marzian", "martian", "curiosity", "perseverance", "jupiter", "giove", "saturn", "venus", "venere", "mercur", "asteroid", "comet", "europa clipper", "juice", "\\bsole\\b", "solar wind", "solar flare"]
+    },
+    {
+      "id": "profondo",
+      "nome": "Spazio profondo",
+      "distanza": "Oltre 4 anni luce",
+      "parole": ["hubble", "webb", "james webb", "\\bstars?\\b", "stell", "galax", "galass", "exoplanet", "esopianet", "black hole", "buc[oh]i? ner", "telescop", "universe", "universo", "supernova", "nebul", "roman"]
+    }
+  ],
+  "giorni_di_riserva": 45,
+  "notizie_minime": 3,
+  "notizie_per_paese": 4,
+  "paesi": [
+    {
+      "id": "italia",
+      "nome": "Italia",
+      "parole": ["ital", "\\basi\\b", "avio\\b", "leonardo\\b", "iride\\b", "vega[- ]c\\b"]
+    },
+    {
+      "id": "francia",
+      "nome": "Francia",
+      "parole": ["france\\b", "french", "franc(ia\\b|es[ei]\\b)", "cnes\\b", "arianegroup", "arianespace", "maiaspace", "adenot"]
+    },
+    {
+      "id": "europa",
+      "nome": "Europa",
+      "parole": ["\\besa\\b", "europa\\b(?! clipper)", "europe", "\\beu\\b", "\\bue\\b", "ariane 6", "iris2", "iris²", "german", "spain", "spanish", "spagn", "\\buk\\b", "british", "britann", "isar aerospace", "\\bpld\\b", "\\borbex", "\\brfa\\b"]
+    },
+    {
+      "id": "usa",
+      "nome": "Stati Uniti",
+      "parole": ["nasa\\b", "spacex", "starship", "starlink", "falcon", "artemis", "blue origin", "new glenn", "\\bula\\b", "vulcan", "boeing", "space force", "pentagon", "congress", "\\bu\\.s\\.", "\\b(?-i:US|USA)\\b", "american", "stati uniti", "hubble", "webb\\b"],
+      "fonti": ["NASA", "Jet Propulsion Laboratory"]
+    },
+    {
+      "id": "cina",
+      "nome": "Cina",
+      "parole": ["chin(a|ese)\\b", "cina\\b", "cines[ei]\\b", "tiangong", "tianwen", "shenzhou", "long march", "lunga marcia", "landspace", "zhuque", "chang[’']e", "yaogan", "guowang", "qianfan"]
+    },
+    {
+      "id": "altri",
+      "nome": "Altri paesi",
+      "parole": ["india\\b", "indian[oie]?\\b", "isro\\b", "japan", "giappon", "jaxa\\b", "russia", "russ[oiae]\\b", "roscosmos", "soyuz", "korea", "corea", "rocket lab", "canad", "australia", "emirat"]
+    }
   ]
 }

@@ -13,9 +13,9 @@ html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:400 1.0625rem/1.5 Archivo,system-ui,sans-serif;color:#0c2340;background:#f3f8fb;overflow-wrap:break-word}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.18em}
 a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-h2,h3{text-wrap:balance}
-h2 a,h3 a{text-decoration:none}
-h2 a:hover,h3 a:hover{text-decoration:underline}
+h2,h3,h4{text-wrap:balance}
+h2 a,h3 a,h4 a{text-decoration:none}
+h2 a:hover,h3 a:hover,h4 a:hover{text-decoration:underline}
 .dentro{max-width:70rem;margin:0 auto;padding:0 1.25rem}
 .testata{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 2rem;padding-top:1.25rem}
 h1{font-size:1.25rem;font-weight:800;font-stretch:110%}
@@ -29,6 +29,15 @@ nav a{display:inline-block;padding:.55rem 0;font-weight:600}
 .secondi{display:grid;gap:2rem;margin-top:3rem}
 .secondi h2{font-size:1.5rem;line-height:1.18;font-weight:700;font-stretch:94%}
 .secondi .sommario{font-size:1.0625rem;margin-top:.5rem}
+#paesi{padding-top:2.5rem;padding-bottom:3.5rem}
+#paesi>header h2{font-size:clamp(1.9rem,5vw,3rem);line-height:1.05;font-weight:800}
+#paesi>header p{margin-top:.35rem;max-width:42rem}
+.mondo{display:grid;gap:2.5rem;margin-top:1.5rem}
+.paese{border-top:3px solid currentColor;padding-top:.75rem}
+.paese h3{font-size:1.5rem;line-height:1.2;font-weight:800;font-stretch:110%}
+.paese article{margin-top:1.1rem}
+.paese h4{font-size:1.0625rem;line-height:1.3;font-weight:650}
+.paese .fonte{margin-top:.25rem}
 .banda{padding:3rem 0 3.5rem;background:var(--b);color:var(--t)}
 .banda header{margin-bottom:1.75rem}
 .banda h2{font-size:clamp(1.9rem,5vw,3rem);line-height:1.05;font-weight:800;font-stretch:var(--w)}
@@ -47,6 +56,7 @@ footer{padding:2.5rem 0 3rem;font-size:.9375rem}
 footer p{max-width:46rem}
 footer p+p{margin-top:.75rem}
 @media(min-width:48rem){
+ .mondo{grid-template-columns:repeat(3,minmax(0,1fr));gap:3rem 2.5rem}
  .secondi{grid-template-columns:1fr 1fr;gap:3rem}
  .banda .dentro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:3rem}
  .banda header{position:sticky;top:2rem;align-self:start}
@@ -57,14 +67,16 @@ footer p+p{margin-top:.75rem}
 <body>
 <div class="dentro">
 <header class="testata"><h1>Space Updates</h1><p>Aggiornato il {{AGGIORNATO}}</p></header>
-<nav aria-label="Sezioni"><ul>{{MENU}}</ul></nav>
+<nav aria-label="Sezioni"><ul><li><a href="#paesi">Per paese</a></li>{{MENU}}</ul></nav>
 </div>
 <main>
 <div class="dentro apertura"><div class="primo">{{PRIMO}}</div><div class="secondi">{{SECONDI}}</div></div>
+<section id="paesi" class="dentro"><header><h2>Per paese</h2><p>Le notizie viste paese per paese. Alcune compaiono anche negli argomenti più sotto.</p>
+<nav aria-label="Paesi"><ul>{{MENU_PAESI}}</ul></nav></header><div class="mondo">{{PAESI}}</div></section>
 {{BANDE}}
 </main>
 <footer><div class="dentro">
-<p>Si aggiorna ogni due giorni. Contano di più le notizie riprese da più testate, quelle recenti e quelle su missioni ed eventi importanti.</p>
+<p>Si aggiorna ogni due giorni. Contano di più le notizie riprese da più testate, quelle recenti e quelle su missioni ed eventi importanti. Se un paese o un argomento ha poche novità, la lista si completa con gli ultimi articoli usciti prima: fa fede la data.</p>
 <p>Fonti: {{FONTI}}. Gli articoli in inglese arrivano tramite Spaceflight News API. Titoli ed estratti appartengono alle rispettive testate.</p>
 {{AVVISO}}
 </div></footer>
