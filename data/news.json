@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T10:45:32+00:00",
+ "aggiornato": "2026-12-29T10:46:36+00:00",
  "errori": [],
  "primo_piano": [
   {
@@ -150,6 +150,21 @@
   ],
   "europa": [
    {
+    "titolo": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
+    "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+    "fonte": "European Spaceflight",
+    "data": "2026-12-29T07:57:26+00:00",
+    "sommario": "The local council responsible for Scotland’s Western Isles has selected a preferred bidder to operate its Spaceport 1 suborbital launch facility. It has also launched a call for…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "lancio",
+    "paesi": [
+     "europa"
+    ],
+    "recente": true,
+    "punti": 3.91
+   },
+   {
     "titolo": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
     "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
     "fonte": "European Spaceflight",
@@ -178,21 +193,6 @@
     ],
     "recente": false,
     "punti": 1.5
-   },
-   {
-    "titolo": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
-    "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
-    "fonte": "European Spaceflight",
-    "data": "2026-12-23T06:00:13+00:00",
-    "sommario": "Spanish rocket builder PLD Space has completed a 120-second hot fire test of its TEPREL-C rocket engine and a wet dress rehearsal of an integrated MIURA 5 first stage. The company…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "lancio",
-    "paesi": [
-     "europa"
-    ],
-    "recente": false,
-    "punti": 1.0
    }
   ],
   "usa": [
@@ -302,7 +302,7 @@
      "cina"
     ],
     "recente": true,
-    "punti": 2.27
+    "punti": 2.26
    },
    {
     "titolo": "China's Mega-Constellations Mega-Article",
@@ -445,7 +445,9 @@
     "lingua": "en",
     "altre": {},
     "sezione": "lancio",
-    "paesi": [],
+    "paesi": [
+     "europa"
+    ],
     "recente": true,
     "punti": 3.91
    },
@@ -525,7 +527,7 @@
      "cina"
     ],
     "recente": true,
-    "punti": 2.27
+    "punti": 2.26
    },
    {
     "titolo": "China's Mega-Constellations Mega-Article",
