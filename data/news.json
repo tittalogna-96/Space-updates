@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T10:46:36+00:00",
+ "aggiornato": "2026-12-31T13:15:32+00:00",
  "errori": [],
  "primo_piano": [
   {
@@ -18,35 +18,38 @@
     "italia"
    ],
    "recente": true,
-   "punti": 16.43
+   "punti": 14.86
   },
   {
-   "titolo": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
-   "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
-   "fonte": "Spaceflight Now",
-   "data": "2026-12-27T21:16:14+00:00",
-   "sommario": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to…",
+   "titolo": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "fonte": "NASA",
+   "data": "2026-12-30T19:21:39+00:00",
+   "sommario": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of…",
    "lingua": "en",
    "altre": {},
-   "sezione": "orbita",
-   "paesi": [],
-   "recente": true,
-   "punti": 6.33
-  },
-  {
-   "titolo": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-   "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-   "fonte": "NASASpaceflight",
-   "data": "2026-12-28T04:44:00+00:00",
-   "sommario": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…",
-   "lingua": "en",
-   "altre": {},
-   "sezione": "lancio",
+   "sezione": "luna",
    "paesi": [
     "usa"
    ],
    "recente": true,
-   "punti": 6.06
+   "punti": 5.44
+  },
+  {
+   "titolo": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+   "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+   "fonte": "European Spaceflight",
+   "data": "2026-12-31T06:00:24+00:00",
+   "sommario": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in…",
+   "lingua": "en",
+   "altre": {},
+   "sezione": "lancio",
+   "paesi": [
+    "italia",
+    "usa"
+   ],
+   "recente": true,
+   "punti": 5.27
   }
  ],
  "paesi": {
@@ -67,7 +70,23 @@
      "italia"
     ],
     "recente": true,
-    "punti": 16.43
+    "punti": 14.86
+   },
+   {
+    "titolo": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+    "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+    "fonte": "European Spaceflight",
+    "data": "2026-12-31T06:00:24+00:00",
+    "sommario": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "lancio",
+    "paesi": [
+     "italia",
+     "usa"
+    ],
+    "recente": true,
+    "punti": 5.27
    },
    {
     "titolo": "Avio Completes Third and Final Vega C Mission of 2026",
@@ -82,22 +101,7 @@
      "italia"
     ],
     "recente": true,
-    "punti": 4.88
-   },
-   {
-    "titolo": "Italian startup Space Industries maps growth plans for new factory",
-    "url": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-    "fonte": "SpaceNews",
-    "data": "2026-12-22T17:24:28+00:00",
-    "sommario": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "terra",
-    "paesi": [
-     "italia"
-    ],
-    "recente": false,
-    "punti": 1.5
+    "punti": 3.31
    }
   ],
   "francia": [
@@ -150,6 +154,21 @@
   ],
   "europa": [
    {
+    "titolo": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+    "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+    "fonte": "European Spaceflight",
+    "data": "2026-12-30T07:29:00+00:00",
+    "sommario": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "europa"
+    ],
+    "recente": true,
+    "punti": 3.07
+   },
+   {
     "titolo": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
     "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
     "fonte": "European Spaceflight",
@@ -162,7 +181,7 @@
      "europa"
     ],
     "recente": true,
-    "punti": 3.91
+    "punti": 2.33
    },
    {
     "titolo": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
@@ -177,25 +196,41 @@
      "europa"
     ],
     "recente": true,
-    "punti": 3.12
-   },
-   {
-    "titolo": "SysNova Challenge: Innovative Mission Concepts for ESA’s LightShip “Equinox”",
-    "url": "https://www.asi.it/2026/12/sysnova-challenge-innovative-mission-concepts-for-esas-lightship-equinox/",
-    "fonte": "ASI",
-    "data": "2026-12-23T08:17:41+00:00",
-    "sommario": "Il lancio è previsto nel 2032…",
-    "lingua": "it",
-    "altre": {},
-    "sezione": "lancio",
-    "paesi": [
-     "europa"
-    ],
-    "recente": false,
-    "punti": 1.5
+    "punti": 1.54
    }
   ],
   "usa": [
+   {
+    "titolo": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+    "fonte": "NASA",
+    "data": "2026-12-30T19:21:39+00:00",
+    "sommario": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "luna",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 5.44
+   },
+   {
+    "titolo": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+    "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+    "fonte": "European Spaceflight",
+    "data": "2026-12-31T06:00:24+00:00",
+    "sommario": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "lancio",
+    "paesi": [
+     "italia",
+     "usa"
+    ],
+    "recente": true,
+    "punti": 5.27
+   },
    {
     "titolo": "SLS Short Stack primed for 39B testing ahead of Artemis III",
     "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
@@ -209,7 +244,7 @@
      "usa"
     ],
     "recente": true,
-    "punti": 6.06
+    "punti": 4.48
    },
    {
     "titolo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
@@ -224,41 +259,40 @@
      "usa"
     ],
     "recente": true,
-    "punti": 5.57
-   },
-   {
-    "titolo": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-    "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
-    "fonte": "Spaceflight Now",
-    "data": "2026-12-27T20:55:45+00:00",
-    "sommario": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "altri",
-     "usa"
-    ],
-    "recente": true,
-    "punti": 4.82
-   },
-   {
-    "titolo": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-    "fonte": "NASA",
-    "data": "2026-12-28T15:25:51+00:00",
-    "sommario": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "usa"
-    ],
-    "recente": true,
-    "punti": 3.9
+    "punti": 3.99
    }
   ],
   "cina": [
+   {
+    "titolo": "Shenzhou-24 Crew Participate in Human Health in Space Research",
+    "url": "https://www.china-in-space.com/p/shenzhou-24-crew-participate-in-human",
+    "fonte": "China in Space",
+    "data": "2026-12-29T15:00:25+00:00",
+    "sommario": "Tiangong TV: December 27th 2026.",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "cina"
+    ],
+    "recente": true,
+    "punti": 4.05
+   },
+   {
+    "titolo": "Zhihang-1 Awaiting Regulatory Approval for Debut Flight",
+    "url": "https://www.china-in-space.com/p/zhihang-1-awaiting-regulatory-approval",
+    "fonte": "China in Space",
+    "data": "2026-12-30T16:27:33+00:00",
+    "sommario": "The first launch vehicle that could demonstrate engine section recovery is waiting to liftoff from Jiuquan.",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "lancio",
+    "paesi": [
+     "cina"
+    ],
+    "recente": true,
+    "punti": 3.35
+   },
    {
     "titolo": "LandSpace's LandTower Gains Funds for Small Constellation Plans",
     "url": "https://www.china-in-space.com/p/landspaces-landtower-gains-funds",
@@ -272,52 +306,7 @@
      "cina"
     ],
     "recente": true,
-    "punti": 3.39
-   },
-   {
-    "titolo": "First Lanyue, Mengzhou Missions Set for 2027, CMSA Details",
-    "url": "https://www.china-in-space.com/p/first-lanyue-mengzhou-missions-set",
-    "fonte": "China in Space",
-    "data": "2026-12-25T13:25:37+00:00",
-    "sommario": "China’s human spaceflight program will have a busy time around the Moon and Earth next year.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "luna",
-    "paesi": [
-     "cina"
-    ],
-    "recente": true,
-    "punti": 2.58
-   },
-   {
-    "titolo": "New Geely Satellite Group Heads to Orbit From Haiyang [Jielong-3 Y14]",
-    "url": "https://www.china-in-space.com/p/new-geely-satellite-group-heads-to",
-    "fonte": "China in Space",
-    "data": "2026-12-27T03:14:32+00:00",
-    "sommario": "Twelve connectivity satellites making up the seventh group has completed the first part of Geely’s constellation.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "cina"
-    ],
-    "recente": true,
-    "punti": 2.26
-   },
-   {
-    "titolo": "China's Mega-Constellations Mega-Article",
-    "url": "https://www.china-in-space.com/p/chinas-mega-constellations-mega-article",
-    "fonte": "China in Space",
-    "data": "2026-12-27T01:29:00+00:00",
-    "sommario": "Tracking China's six mega-constellation efforts in low Earth orbit.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "cina"
-    ],
-    "recente": true,
-    "punti": 2.21
+    "punti": 1.81
    }
   ],
   "altri": [
@@ -335,7 +324,23 @@
      "usa"
     ],
     "recente": true,
-    "punti": 4.82
+    "punti": 3.24
+   },
+   {
+    "titolo": "ISS Cooling Loop B Back in Operation",
+    "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/",
+    "fonte": "SpacePolicyOnline.com",
+    "data": "2026-12-29T23:04:41+00:00",
+    "sommario": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadian Space Agency’s Joshua…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "orbita",
+    "paesi": [
+     "altri",
+     "usa"
+    ],
+    "recente": true,
+    "punti": 2.81
    },
    {
     "titolo": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
@@ -353,27 +358,71 @@
     ],
     "recente": false,
     "punti": 1.0
-   },
-   {
-    "titolo": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-    "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-    "fonte": "Spaceflight Now",
-    "data": "2026-12-04T01:38:38+00:00",
-    "sommario": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the opening of a 29-minute window.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "lancio",
-    "paesi": [
-     "altri",
-     "usa"
-    ],
-    "recente": false,
-    "punti": 1.5
    }
   ]
  },
  "sezioni": {
   "terra": [
+   {
+    "titolo": "Shenzhou-24 Crew Participate in Human Health in Space Research",
+    "url": "https://www.china-in-space.com/p/shenzhou-24-crew-participate-in-human",
+    "fonte": "China in Space",
+    "data": "2026-12-29T15:00:25+00:00",
+    "sommario": "Tiangong TV: December 27th 2026.",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "cina"
+    ],
+    "recente": true,
+    "punti": 4.05
+   },
+   {
+    "titolo": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+    "fonte": "NASA",
+    "data": "2026-12-30T19:07:59+00:00",
+    "sommario": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.93
+   },
+   {
+    "titolo": "NASA Awards Program Analysis, Support Services Contract",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+    "fonte": "NASA",
+    "data": "2026-12-29T21:05:59+00:00",
+    "sommario": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.25
+   },
+   {
+    "titolo": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+    "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+    "fonte": "European Spaceflight",
+    "data": "2026-12-30T07:29:00+00:00",
+    "sommario": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "europa"
+    ],
+    "recente": true,
+    "punti": 3.07
+   },
    {
     "titolo": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
     "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
@@ -387,40 +436,55 @@
      "europa"
     ],
     "recente": true,
-    "punti": 3.12
-   },
-   {
-    "titolo": "China's Space Alliances a Focus of New Book",
-    "url": "https://www.china-in-space.com/p/chinas-space-alliances-a-focus-of",
-    "fonte": "China in Space",
-    "data": "2026-12-24T19:47:46+00:00",
-    "sommario": "A review of ‘Space Alliances: Global Space Leaders, Friends and Enemies’ by Brian Harvey.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "terra",
-    "paesi": [
-     "cina"
-    ],
-    "recente": false,
-    "punti": 1.0
-   },
-   {
-    "titolo": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
-    "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/",
-    "fonte": "European Spaceflight",
-    "data": "2026-12-24T06:00:24+00:00",
-    "sommario": "French Space Minister Philippe Baptiste has expressed surprise at ArianeGroup’s abrupt removal of MaiaSpace CEO Yohann Leroy, cautioning against burdening the rocket builder with…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "terra",
-    "paesi": [
-     "francia"
-    ],
-    "recente": false,
-    "punti": 1.0
+    "punti": 1.54
    }
   ],
   "lancio": [
+   {
+    "titolo": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+    "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+    "fonte": "NASASpaceflight",
+    "data": "2026-12-28T04:44:00+00:00",
+    "sommario": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "lancio",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 4.48
+   },
+   {
+    "titolo": "2026 NASA Engineering & Safety Center Honor Awards",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+    "fonte": "NASA",
+    "data": "2026-12-30T20:20:27+00:00",
+    "sommario": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "lancio",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.97
+   },
+   {
+    "titolo": "Zhihang-1 Awaiting Regulatory Approval for Debut Flight",
+    "url": "https://www.china-in-space.com/p/zhihang-1-awaiting-regulatory-approval",
+    "fonte": "China in Space",
+    "data": "2026-12-30T16:27:33+00:00",
+    "sommario": "The first launch vehicle that could demonstrate engine section recovery is waiting to liftoff from Jiuquan.",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "lancio",
+    "paesi": [
+     "cina"
+    ],
+    "recente": true,
+    "punti": 3.35
+   },
    {
     "titolo": "Avio Completes Third and Final Vega C Mission of 2026",
     "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
@@ -434,7 +498,7 @@
      "italia"
     ],
     "recente": true,
-    "punti": 4.88
+    "punti": 3.31
    },
    {
     "titolo": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
@@ -449,25 +513,64 @@
      "europa"
     ],
     "recente": true,
-    "punti": 3.91
-   },
-   {
-    "titolo": "Humanity now has its first Fully Recoverable Rocket",
-    "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-    "fonte": "NASASpaceflight",
-    "data": "2026-12-23T22:36:15+00:00",
-    "sommario": "SpaceX has done something no one else has: brought back all stages of an orbital-class…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "lancio",
-    "paesi": [
-     "usa"
-    ],
-    "recente": false,
-    "punti": 2.5
+    "punti": 2.33
    }
   ],
   "orbita": [
+   {
+    "titolo": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+    "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
+    "fonte": "Spaceflight Now",
+    "data": "2026-12-29T21:47:58+00:00",
+    "sommario": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "orbita",
+    "paesi": [],
+    "recente": true,
+    "punti": 4.77
+   },
+   {
+    "titolo": "Successful spacewalk complete; replacement coolant pump up and running",
+    "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+    "fonte": "Spaceflight Now",
+    "data": "2026-12-29T22:00:53+00:00",
+    "sommario": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "orbita",
+    "paesi": [],
+    "recente": true,
+    "punti": 4.77
+   },
+   {
+    "titolo": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+    "fonte": "Spaceflight Now",
+    "data": "2026-12-27T21:16:14+00:00",
+    "sommario": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "orbita",
+    "paesi": [],
+    "recente": true,
+    "punti": 4.75
+   },
+   {
+    "titolo": "Snowy Chicago",
+    "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+    "fonte": "NASA",
+    "data": "2026-12-30T16:33:12+00:00",
+    "sommario": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "orbita",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.85
+   },
    {
     "titolo": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
     "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
@@ -482,82 +585,22 @@
      "usa"
     ],
     "recente": true,
-    "punti": 4.82
+    "punti": 3.24
    },
    {
-    "titolo": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-    "fonte": "NASA",
-    "data": "2026-12-28T15:25:51+00:00",
-    "sommario": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-    "lingua": "en",
+    "titolo": "Dopo tre attività extraveicolari, la ISS ha di nuovo entrambi i circuiti di raffreddamento funzionanti",
+    "url": "https://www.astrospace.it/2026/12/30/stazione-spaziale-internazionale-pompa-raffreddamento/",
+    "fonte": "AstroSpace",
+    "data": "2026-12-30T09:50:46+00:00",
+    "sommario": "La Stazione Spaziale Internazionale ha di nuovo entrambi i circuiti di raffreddamento esterni funzionanti. Martedì 29 dicembre l’astronauta della NASA Anil Menon e Joshua Kutryk…",
+    "lingua": "it",
     "altre": {},
     "sezione": "orbita",
     "paesi": [
      "usa"
     ],
     "recente": true,
-    "punti": 3.9
-   },
-   {
-    "titolo": "LandSpace's LandTower Gains Funds for Small Constellation Plans",
-    "url": "https://www.china-in-space.com/p/landspaces-landtower-gains-funds",
-    "fonte": "China in Space",
-    "data": "2026-12-28T15:13:47+00:00",
-    "sommario": "No more than one hundred satellites may be launched for a ‘backbone’ constellation system.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "cina"
-    ],
-    "recente": true,
-    "punti": 3.39
-   },
-   {
-    "titolo": "New Geely Satellite Group Heads to Orbit From Haiyang [Jielong-3 Y14]",
-    "url": "https://www.china-in-space.com/p/new-geely-satellite-group-heads-to",
-    "fonte": "China in Space",
-    "data": "2026-12-27T03:14:32+00:00",
-    "sommario": "Twelve connectivity satellites making up the seventh group has completed the first part of Geely’s constellation.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "cina"
-    ],
-    "recente": true,
-    "punti": 2.26
-   },
-   {
-    "titolo": "China's Mega-Constellations Mega-Article",
-    "url": "https://www.china-in-space.com/p/chinas-mega-constellations-mega-article",
-    "fonte": "China in Space",
-    "data": "2026-12-27T01:29:00+00:00",
-    "sommario": "Tracking China's six mega-constellation efforts in low Earth orbit.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "cina"
-    ],
-    "recente": true,
-    "punti": 2.21
-   },
-   {
-    "titolo": "Yaogan-56 Constellation Expands With New Satellite Launch [Long March 4B Y77]",
-    "url": "https://www.china-in-space.com/p/yaogan-56-constellation-expands-with-d40",
-    "fonte": "China in Space",
-    "data": "2026-12-26T16:47:08+00:00",
-    "sommario": "Six more satellites have left Jiuquan to collect data about the Earth below them, expected to work alongside three previous groups.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "cina"
-    ],
-    "recente": true,
-    "punti": 1.94
+    "punti": 3.14
    }
   ],
   "luna": [
@@ -574,37 +617,37 @@
      "usa"
     ],
     "recente": true,
-    "punti": 5.57
+    "punti": 3.99
    },
    {
-    "titolo": "First Lanyue, Mengzhou Missions Set for 2027, CMSA Details",
-    "url": "https://www.china-in-space.com/p/first-lanyue-mengzhou-missions-set",
-    "fonte": "China in Space",
-    "data": "2026-12-25T13:25:37+00:00",
-    "sommario": "China’s human spaceflight program will have a busy time around the Moon and Earth next year.",
-    "lingua": "en",
+    "titolo": "Ecco le prime informazioni su Lunarlink, la costellazione di SpaceX per internet sulla Luna",
+    "url": "https://www.astrospace.it/2026/12/29/ecco-le-prime-informazioni-su-lunarlink-la-costellazione-di-spacex-per-internet-sulla-luna/",
+    "fonte": "AstroSpace",
+    "data": "2026-12-29T12:02:21+00:00",
+    "sommario": "SpaceX ha presentato un piano per realizzare una costellazione satellitare per le telecomunicazioni per collegare la Terra alla Luna. L’azienda ha presentato alla Federal…",
+    "lingua": "it",
     "altre": {},
     "sezione": "luna",
     "paesi": [
-     "cina"
+     "usa"
     ],
     "recente": true,
-    "punti": 2.58
+    "punti": 3.96
    },
    {
-    "titolo": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
-    "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/",
+    "titolo": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+    "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
     "fonte": "NASASpaceflight",
-    "data": "2026-12-24T20:30:53+00:00",
-    "sommario": "To cap off 2026, a year that has seen significant changes to NASA’s human exploration…",
+    "data": "2026-12-29T22:41:56+00:00",
+    "sommario": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed…",
     "lingua": "en",
     "altre": {},
     "sezione": "luna",
     "paesi": [
      "usa"
     ],
-    "recente": false,
-    "punti": 1.0
+    "recente": true,
+    "punti": 2.79
    }
   ],
   "pianeti": [
@@ -656,6 +699,21 @@
   ],
   "profondo": [
    {
+    "titolo": "Dramatic, Colorful Scene in Orion A",
+    "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+    "fonte": "NASA",
+    "data": "2026-12-29T15:23:02+00:00",
+    "sommario": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "profondo",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.07
+   },
+   {
     "titolo": "Webb Telescope Brings Hidden Stars to Light",
     "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
     "fonte": "NASA",
@@ -668,7 +726,7 @@
      "usa"
     ],
     "recente": true,
-    "punti": 3.89
+    "punti": 2.31
    },
    {
     "titolo": "Cinque anni dal lancio del James Webb. Cosa ci ha raccontato finora, e cosa può ancora raccontarci?",
@@ -684,21 +742,6 @@
     ],
     "recente": false,
     "punti": 1.0
-   },
-   {
-    "titolo": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-    "fonte": "NASA",
-    "data": "2026-12-24T10:00:00+00:00",
-    "sommario": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "profondo",
-    "paesi": [
-     "usa"
-    ],
-    "recente": false,
-    "punti": 1.5
    }
   ]
  }
