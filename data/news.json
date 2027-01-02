@@ -1,25 +1,7 @@
 {
- "aggiornato": "2026-12-31T13:15:32+00:00",
+ "aggiornato": "2027-01-02T12:23:23+00:00",
  "errori": [],
  "primo_piano": [
-  {
-   "titolo": "IRIDE: lanciati i primi sei satelliti radar Nimbus con Vega-C",
-   "url": "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/",
-   "fonte": "ASI",
-   "data": "2026-12-28T12:45:50+00:00",
-   "sommario": "Un successo della filiera spaziale italiana…",
-   "lingua": "it",
-   "altre": {
-    "AstroSpace": "https://www.astrospace.it/2026/12/28/vega-c-ha-portato-in-orbita-i-primi-sei-satelliti-radar-nimbus-sar-della-costellazione-italiana-iride/",
-    "NASASpaceflight": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/"
-   },
-   "sezione": "lancio",
-   "paesi": [
-    "italia"
-   ],
-   "recente": true,
-   "punti": 14.86
-  },
   {
    "titolo": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
@@ -33,7 +15,7 @@
     "usa"
    ],
    "recente": true,
-   "punti": 5.44
+   "punti": 4.6
   },
   {
    "titolo": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
@@ -49,29 +31,26 @@
     "usa"
    ],
    "recente": true,
-   "punti": 5.27
+   "punti": 3.8
+  },
+  {
+   "titolo": "SpaceForest Proposes Funding the Construction of a Polish Suborbital Launch Facility",
+   "url": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+   "fonte": "European Spaceflight",
+   "data": "2027-01-02T06:00:42+00:00",
+   "sommario": "Polish rocket builder SpaceForest has proposed financing the construction of a permanent suborbital launch facility on the country’s Baltic coast. In an 11 December update, the…",
+   "lingua": "en",
+   "altre": {},
+   "sezione": "terra",
+   "paesi": [
+    "europa"
+   ],
+   "recente": true,
+   "punti": 3.8
   }
  ],
  "paesi": {
   "italia": [
-   {
-    "titolo": "IRIDE: lanciati i primi sei satelliti radar Nimbus con Vega-C",
-    "url": "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/",
-    "fonte": "ASI",
-    "data": "2026-12-28T12:45:50+00:00",
-    "sommario": "Un successo della filiera spaziale italiana…",
-    "lingua": "it",
-    "altre": {
-     "AstroSpace": "https://www.astrospace.it/2026/12/28/vega-c-ha-portato-in-orbita-i-primi-sei-satelliti-radar-nimbus-sar-della-costellazione-italiana-iride/",
-     "NASASpaceflight": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/"
-    },
-    "sezione": "lancio",
-    "paesi": [
-     "italia"
-    ],
-    "recente": true,
-    "punti": 14.86
-   },
    {
     "titolo": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
     "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
@@ -86,7 +65,22 @@
      "usa"
     ],
     "recente": true,
-    "punti": 5.27
+    "punti": 3.8
+   },
+   {
+    "titolo": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+    "url": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/",
+    "fonte": "European Spaceflight",
+    "data": "2027-01-01T06:00:51+00:00",
+    "sommario": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "orbita",
+    "paesi": [
+     "italia"
+    ],
+    "recente": true,
+    "punti": 3.05
    },
    {
     "titolo": "Avio Completes Third and Final Vega C Mission of 2026",
@@ -100,8 +94,8 @@
     "paesi": [
      "italia"
     ],
-    "recente": true,
-    "punti": 3.31
+    "recente": false,
+    "punti": 2.5
    }
   ],
   "francia": [
@@ -154,6 +148,21 @@
   ],
   "europa": [
    {
+    "titolo": "SpaceForest Proposes Funding the Construction of a Polish Suborbital Launch Facility",
+    "url": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+    "fonte": "European Spaceflight",
+    "data": "2027-01-02T06:00:42+00:00",
+    "sommario": "Polish rocket builder SpaceForest has proposed financing the construction of a permanent suborbital launch facility on the country’s Baltic coast. In an 11 December update, the…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "europa"
+    ],
+    "recente": true,
+    "punti": 3.8
+   },
+   {
     "titolo": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
     "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
     "fonte": "European Spaceflight",
@@ -166,7 +175,7 @@
      "europa"
     ],
     "recente": true,
-    "punti": 3.07
+    "punti": 1.6
    },
    {
     "titolo": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
@@ -180,23 +189,8 @@
     "paesi": [
      "europa"
     ],
-    "recente": true,
-    "punti": 2.33
-   },
-   {
-    "titolo": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
-    "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
-    "fonte": "European Spaceflight",
-    "data": "2026-12-28T06:30:54+00:00",
-    "sommario": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "terra",
-    "paesi": [
-     "europa"
-    ],
-    "recente": true,
-    "punti": 1.54
+    "recente": false,
+    "punti": 1.0
    }
   ],
   "usa": [
@@ -213,7 +207,7 @@
      "usa"
     ],
     "recente": true,
-    "punti": 5.44
+    "punti": 4.6
    },
    {
     "titolo": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
@@ -229,40 +223,70 @@
      "usa"
     ],
     "recente": true,
-    "punti": 5.27
+    "punti": 3.8
    },
    {
-    "titolo": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-    "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-    "fonte": "NASASpaceflight",
-    "data": "2026-12-28T04:44:00+00:00",
-    "sommario": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…",
+    "titolo": "2027 and Still Counting",
+    "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+    "fonte": "NASA",
+    "data": "2027-01-01T05:00:00+00:00",
+    "sommario": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.52
+   },
+   {
+    "titolo": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "url": "https://www.nasa.gov/news-release/nasa/",
+    "fonte": "NASA",
+    "data": "2027-01-01T03:02:03+00:00",
+    "sommario": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.46
+   }
+  ],
+  "cina": [
+   {
+    "titolo": "China Lands New Space Milestones in 2026",
+    "url": "https://www.china-in-space.com/p/china-lands-new-space-milestones",
+    "fonte": "China in Space",
+    "data": "2027-01-01T16:16:32+00:00",
+    "sommario": "A brief look back at the past year in China’s space program and sector.",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "cina"
+    ],
+    "recente": true,
+    "punti": 3.37
+   },
+   {
+    "titolo": "Up to Six Commercial Launch Firms Will Survive in China, Cosmoleap CEO Predicts",
+    "url": "https://www.china-in-space.com/p/up-to-six-commercial-launch-firms",
+    "fonte": "China in Space",
+    "data": "2026-12-31T16:38:43+00:00",
+    "sommario": "Four companies are clear frontrunners today alongside dominant state-owned enterprises under the China Aerospace Science and Technology Corporation.",
     "lingua": "en",
     "altre": {},
     "sezione": "lancio",
     "paesi": [
-     "usa"
+     "cina"
     ],
     "recente": true,
-    "punti": 4.48
+    "punti": 2.63
    },
-   {
-    "titolo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-    "fonte": "NASA",
-    "data": "2026-12-28T20:58:44+00:00",
-    "sommario": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "luna",
-    "paesi": [
-     "usa"
-    ],
-    "recente": true,
-    "punti": 3.99
-   }
-  ],
-  "cina": [
    {
     "titolo": "Shenzhou-24 Crew Participate in Human Health in Space Research",
     "url": "https://www.china-in-space.com/p/shenzhou-24-crew-participate-in-human",
@@ -276,7 +300,7 @@
      "cina"
     ],
     "recente": true,
-    "punti": 4.05
+    "punti": 2.58
    },
    {
     "titolo": "Zhihang-1 Awaiting Regulatory Approval for Debut Flight",
@@ -291,41 +315,10 @@
      "cina"
     ],
     "recente": true,
-    "punti": 3.35
-   },
-   {
-    "titolo": "LandSpace's LandTower Gains Funds for Small Constellation Plans",
-    "url": "https://www.china-in-space.com/p/landspaces-landtower-gains-funds",
-    "fonte": "China in Space",
-    "data": "2026-12-28T15:13:47+00:00",
-    "sommario": "No more than one hundred satellites may be launched for a ‘backbone’ constellation system.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "cina"
-    ],
-    "recente": true,
-    "punti": 1.81
+    "punti": 1.88
    }
   ],
   "altri": [
-   {
-    "titolo": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-    "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
-    "fonte": "Spaceflight Now",
-    "data": "2026-12-27T20:55:45+00:00",
-    "sommario": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "altri",
-     "usa"
-    ],
-    "recente": true,
-    "punti": 3.24
-   },
    {
     "titolo": "ISS Cooling Loop B Back in Operation",
     "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/",
@@ -340,7 +333,23 @@
      "usa"
     ],
     "recente": true,
-    "punti": 2.81
+    "punti": 1.33
+   },
+   {
+    "titolo": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+    "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+    "fonte": "Spaceflight Now",
+    "data": "2026-12-27T20:55:45+00:00",
+    "sommario": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "orbita",
+    "paesi": [
+     "altri",
+     "usa"
+    ],
+    "recente": false,
+    "punti": 3.0
    },
    {
     "titolo": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
@@ -364,6 +373,66 @@
  "sezioni": {
   "terra": [
    {
+    "titolo": "2027 and Still Counting",
+    "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+    "fonte": "NASA",
+    "data": "2027-01-01T05:00:00+00:00",
+    "sommario": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.52
+   },
+   {
+    "titolo": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "url": "https://www.nasa.gov/news-release/nasa/",
+    "fonte": "NASA",
+    "data": "2027-01-01T03:02:03+00:00",
+    "sommario": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.46
+   },
+   {
+    "titolo": "China Lands New Space Milestones in 2026",
+    "url": "https://www.china-in-space.com/p/china-lands-new-space-milestones",
+    "fonte": "China in Space",
+    "data": "2027-01-01T16:16:32+00:00",
+    "sommario": "A brief look back at the past year in China’s space program and sector.",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "cina"
+    ],
+    "recente": true,
+    "punti": 3.37
+   },
+   {
+    "titolo": "Trump Signs 2026 NASA Authorization Into Law",
+    "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/",
+    "fonte": "SpacePolicyOnline.com",
+    "data": "2026-12-31T20:21:11+00:00",
+    "sommario": "President Trump has signed the 2026 NASA Authorization Act into law, the first reauthorization for NASA since 2022. Among its many provisions, the bill strongly supports NASA’s…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "terra",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 2.75
+   },
+   {
     "titolo": "Shenzhou-24 Crew Participate in Human Health in Space Research",
     "url": "https://www.china-in-space.com/p/shenzhou-24-crew-participate-in-human",
     "fonte": "China in Space",
@@ -376,7 +445,7 @@
      "cina"
     ],
     "recente": true,
-    "punti": 4.05
+    "punti": 2.58
    },
    {
     "titolo": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
@@ -391,69 +460,24 @@
      "usa"
     ],
     "recente": true,
-    "punti": 3.93
-   },
-   {
-    "titolo": "NASA Awards Program Analysis, Support Services Contract",
-    "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-    "fonte": "NASA",
-    "data": "2026-12-29T21:05:59+00:00",
-    "sommario": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "terra",
-    "paesi": [
-     "usa"
-    ],
-    "recente": true,
-    "punti": 3.25
-   },
-   {
-    "titolo": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
-    "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
-    "fonte": "European Spaceflight",
-    "data": "2026-12-30T07:29:00+00:00",
-    "sommario": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "terra",
-    "paesi": [
-     "europa"
-    ],
-    "recente": true,
-    "punti": 3.07
-   },
-   {
-    "titolo": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
-    "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
-    "fonte": "European Spaceflight",
-    "data": "2026-12-28T06:30:54+00:00",
-    "sommario": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "terra",
-    "paesi": [
-     "europa"
-    ],
-    "recente": true,
-    "punti": 1.54
+    "punti": 2.46
    }
   ],
   "lancio": [
    {
-    "titolo": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-    "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-    "fonte": "NASASpaceflight",
-    "data": "2026-12-28T04:44:00+00:00",
-    "sommario": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…",
+    "titolo": "Up to Six Commercial Launch Firms Will Survive in China, Cosmoleap CEO Predicts",
+    "url": "https://www.china-in-space.com/p/up-to-six-commercial-launch-firms",
+    "fonte": "China in Space",
+    "data": "2026-12-31T16:38:43+00:00",
+    "sommario": "Four companies are clear frontrunners today alongside dominant state-owned enterprises under the China Aerospace Science and Technology Corporation.",
     "lingua": "en",
     "altre": {},
     "sezione": "lancio",
     "paesi": [
-     "usa"
+     "cina"
     ],
     "recente": true,
-    "punti": 4.48
+    "punti": 2.63
    },
    {
     "titolo": "2026 NASA Engineering & Safety Center Honor Awards",
@@ -468,7 +492,7 @@
      "usa"
     ],
     "recente": true,
-    "punti": 3.97
+    "punti": 2.5
    },
    {
     "titolo": "Zhihang-1 Awaiting Regulatory Approval for Debut Flight",
@@ -483,53 +507,10 @@
      "cina"
     ],
     "recente": true,
-    "punti": 3.35
-   },
-   {
-    "titolo": "Avio Completes Third and Final Vega C Mission of 2026",
-    "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
-    "fonte": "European Spaceflight",
-    "data": "2026-12-28T15:02:43+00:00",
-    "sommario": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "lancio",
-    "paesi": [
-     "italia"
-    ],
-    "recente": true,
-    "punti": 3.31
-   },
-   {
-    "titolo": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
-    "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
-    "fonte": "European Spaceflight",
-    "data": "2026-12-29T07:57:26+00:00",
-    "sommario": "The local council responsible for Scotland’s Western Isles has selected a preferred bidder to operate its Spaceport 1 suborbital launch facility. It has also launched a call for…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "lancio",
-    "paesi": [
-     "europa"
-    ],
-    "recente": true,
-    "punti": 2.33
+    "punti": 1.88
    }
   ],
   "orbita": [
-   {
-    "titolo": "As it happened: Third spacewalk to complete repairs to space station cooling system",
-    "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
-    "fonte": "Spaceflight Now",
-    "data": "2026-12-29T21:47:58+00:00",
-    "sommario": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [],
-    "recente": true,
-    "punti": 4.77
-   },
    {
     "titolo": "Successful spacewalk complete; replacement coolant pump up and running",
     "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
@@ -541,20 +522,48 @@
     "sezione": "orbita",
     "paesi": [],
     "recente": true,
-    "punti": 4.77
+    "punti": 3.3
    },
    {
-    "titolo": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
-    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+    "titolo": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+    "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
     "fonte": "Spaceflight Now",
-    "data": "2026-12-27T21:16:14+00:00",
-    "sommario": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to…",
+    "data": "2026-12-29T21:47:58+00:00",
+    "sommario": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
     "lingua": "en",
     "altre": {},
     "sezione": "orbita",
     "paesi": [],
     "recente": true,
-    "punti": 4.75
+    "punti": 3.29
+   },
+   {
+    "titolo": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+    "url": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/",
+    "fonte": "European Spaceflight",
+    "data": "2027-01-01T06:00:51+00:00",
+    "sommario": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "orbita",
+    "paesi": [
+     "italia"
+    ],
+    "recente": true,
+    "punti": 3.05
+   },
+   {
+    "titolo": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+    "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+    "fonte": "NASASpaceflight",
+    "data": "2026-12-31T22:26:38+00:00",
+    "sommario": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "orbita",
+    "paesi": [],
+    "recente": true,
+    "punti": 2.81
    },
    {
     "titolo": "Snowy Chicago",
@@ -569,23 +578,7 @@
      "usa"
     ],
     "recente": true,
-    "punti": 3.85
-   },
-   {
-    "titolo": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
-    "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
-    "fonte": "Spaceflight Now",
-    "data": "2026-12-27T20:55:45+00:00",
-    "sommario": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "orbita",
-    "paesi": [
-     "altri",
-     "usa"
-    ],
-    "recente": true,
-    "punti": 3.24
+    "punti": 2.38
    },
    {
     "titolo": "Dopo tre attività extraveicolari, la ISS ha di nuovo entrambi i circuiti di raffreddamento funzionanti",
@@ -600,40 +593,10 @@
      "usa"
     ],
     "recente": true,
-    "punti": 3.14
+    "punti": 1.67
    }
   ],
   "luna": [
-   {
-    "titolo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-    "fonte": "NASA",
-    "data": "2026-12-28T20:58:44+00:00",
-    "sommario": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space…",
-    "lingua": "en",
-    "altre": {},
-    "sezione": "luna",
-    "paesi": [
-     "usa"
-    ],
-    "recente": true,
-    "punti": 3.99
-   },
-   {
-    "titolo": "Ecco le prime informazioni su Lunarlink, la costellazione di SpaceX per internet sulla Luna",
-    "url": "https://www.astrospace.it/2026/12/29/ecco-le-prime-informazioni-su-lunarlink-la-costellazione-di-spacex-per-internet-sulla-luna/",
-    "fonte": "AstroSpace",
-    "data": "2026-12-29T12:02:21+00:00",
-    "sommario": "SpaceX ha presentato un piano per realizzare una costellazione satellitare per le telecomunicazioni per collegare la Terra alla Luna. L’azienda ha presentato alla Federal…",
-    "lingua": "it",
-    "altre": {},
-    "sezione": "luna",
-    "paesi": [
-     "usa"
-    ],
-    "recente": true,
-    "punti": 3.96
-   },
    {
     "titolo": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
     "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
@@ -647,10 +610,55 @@
      "usa"
     ],
     "recente": true,
-    "punti": 2.79
+    "punti": 1.32
+   },
+   {
+    "titolo": "Ecco le prime informazioni su Lunarlink, la costellazione di SpaceX per internet sulla Luna",
+    "url": "https://www.astrospace.it/2026/12/29/ecco-le-prime-informazioni-su-lunarlink-la-costellazione-di-spacex-per-internet-sulla-luna/",
+    "fonte": "AstroSpace",
+    "data": "2026-12-29T12:02:21+00:00",
+    "sommario": "SpaceX ha presentato un piano per realizzare una costellazione satellitare per le telecomunicazioni per collegare la Terra alla Luna. L’azienda ha presentato alla Federal…",
+    "lingua": "it",
+    "altre": {},
+    "sezione": "luna",
+    "paesi": [
+     "usa"
+    ],
+    "recente": false,
+    "punti": 2.5
+   },
+   {
+    "titolo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+    "fonte": "NASA",
+    "data": "2026-12-28T20:58:44+00:00",
+    "sommario": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "luna",
+    "paesi": [
+     "usa"
+    ],
+    "recente": false,
+    "punti": 3.0
    }
   ],
   "pianeti": [
+   {
+    "titolo": "What’s Up: January 2027 Skywatching Tips from NASA",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+    "fonte": "NASA",
+    "data": "2026-12-31T17:00:05+00:00",
+    "sommario": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then…",
+    "lingua": "en",
+    "altre": {},
+    "sezione": "pianeti",
+    "paesi": [
+     "usa"
+    ],
+    "recente": true,
+    "punti": 3.14
+   },
    {
     "titolo": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
     "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
@@ -680,21 +688,6 @@
     ],
     "recente": false,
     "punti": 1.5
-   },
-   {
-    "titolo": "La missione Hera dell’ESA è stata estesa: nel 2028 sorvolerà Benguella, un asteroide quasi sconosciuto",
-    "url": "https://www.astrospace.it/2026/12/22/la-missione-hera-dellesa-e-stata-estesa-nel-2028-sorvolera-benguella-un-asteroide-quasi-sconosciuto/",
-    "fonte": "AstroSpace",
-    "data": "2026-12-22T11:57:30+00:00",
-    "sommario": "La missione Hera dell’ESA continuerà oltre la data di conclusione prevista. Il Consiglio del programma di Sicurezza spaziale dell’ESA ha approvato un’estensione, con cui, dopo…",
-    "lingua": "it",
-    "altre": {},
-    "sezione": "pianeti",
-    "paesi": [
-     "europa"
-    ],
-    "recente": false,
-    "punti": 1.0
    }
   ],
   "profondo": [
@@ -711,7 +704,7 @@
      "usa"
     ],
     "recente": true,
-    "punti": 3.07
+    "punti": 1.59
    },
    {
     "titolo": "Webb Telescope Brings Hidden Stars to Light",
@@ -725,8 +718,8 @@
     "paesi": [
      "usa"
     ],
-    "recente": true,
-    "punti": 2.31
+    "recente": false,
+    "punti": 1.5
    },
    {
     "titolo": "Cinque anni dal lancio del James Webb. Cosa ci ha raccontato finora, e cosa può ancora raccontarci?",
